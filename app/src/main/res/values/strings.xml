@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="full_name">Francis Ngunjiri</string>
+    <string name="phone_number">+254799448006</string>
+    <string name="title">Android Developer</string>
+    <string name="tiktok_handle_one">francis.ngunjiri6</string>
+    <string name="tiktok_handle_two">francisngunjiri7</string>
+    <string name="email">francisngunjiri678@gmail.com</string>
+</resources>
